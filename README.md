@@ -7,7 +7,7 @@ At AlphaSights I led the company's first LLM-powered workflow and a schema clean
 - **[Pulse](https://github.com/alisabondar/pulse)**: HIPAA-ready clinician dashboard with encrypted, searchable records, de-identified AI summaries and an audit trail on every view
 - **[SoilMate](https://soilmate.dev)**: AI garden planner grounded in real climate data, with an animated pixel-art garden
 - **[inkloom](https://inkloom.vercel.app)**: template studio for artists that turns AI concepts into line art, palettes and a step-by-step plan
-- **[Since Yesterday](https://github.com/alisabondar/since-yesterday)**: a calm daily AI & tech briefing: one shared LLM scrub each morning, ranked for every reader in the browser
+- **[Since Yesterday](https://sinceyesterday.io)**: a calm daily AI & tech briefing: one shared LLM scrub each morning, ranked for every reader in the browser
 
 **Stack:** TypeScript, React, Next.js, Python, FastAPI, Kotlin, PostgreSQL, AWS
 
